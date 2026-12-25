@@ -1,0 +1,208 @@
+{
+  "version": "voice-studio-preview-0.4",
+  "overlay": [
+    {
+      "name": "Applio/LICENSE",
+      "sha256": "72c54bda40795cf382097befa7f63d8c38c6adf9ceb9861e12424fc048d0f18a"
+    },
+    {
+      "name": "Applio/TERMS_OF_USE.md",
+      "sha256": "f69d6a9b365f5aea516531d70851d0c893563e37046f186f12e2ec895bc5a4dd"
+    },
+    {
+      "name": "Applio/app.py",
+      "sha256": "c3fcea5e636f43d82ac5b10d010f40a9f785c28311fef99c3c42e744e9e8bab2"
+    },
+    {
+      "name": "Applio/core.py",
+      "sha256": "ea2e275363d84a71b87ff9fd60cbf382bef59ebfe675ec5c6cb50624b942b30e"
+    },
+    {
+      "name": "Applio/assets/app_shell.py",
+      "sha256": "7d8db9e052849f0df3b99e8c9078c7e413b273ae1b302f7639e938297f9e794e"
+    },
+    {
+      "name": "Applio/assets/ui/shell.css",
+      "sha256": "efcf82e40a4d4b9fe36d110212cce47e4aeca9c8fee793b98e5e0581d7f01758"
+    },
+    {
+      "name": "Applio/assets/ui/studio-mark.svg",
+      "sha256": "95d4f51dc739dd2f532ddb2cc68ee5b83b168daa23913c4e22bfb60ce9ef9a99"
+    },
+    {
+      "name": "Applio/rvc/train/train.py",
+      "sha256": "f939f766721bf83eb738dd8056ddc692e813534ebe4cdb53d667ae32f366dc79"
+    },
+    {
+      "name": "Applio/rvc/train/extract/extract.py",
+      "sha256": "e1e23ef35de8319dbc1fb64c4635e98eade8b43e82162474dd9df5ef9e1c28ec"
+    },
+    {
+      "name": "Applio/tabs/download/download.py",
+      "sha256": "19384e17c994026084631b1a33f4c8fa106742bd3f5599018e263a81f4e656d7"
+    },
+    {
+      "name": "Applio/tabs/inference/inference.py",
+      "sha256": "2a8ed4b150ef0298815c80fae025bd24093f4529663daac76aa5d6f0904e077e"
+    },
+    {
+      "name": "Applio/tabs/train/train.py",
+      "sha256": "e0c2329f94ea37366bb8d502f9ed59856e86d0c1b5c53c2938cda426d13badf8"
+    },
+    {
+      "name": "Applio/tabs/train/library_ui.py",
+      "sha256": "df4533e8a3062b3cd092aebf376bee42f8a1b9876d896a9448cef0bba2322710"
+    },
+    {
+      "name": "Applio/tabs/cover/cover.py",
+      "sha256": "eb7b99108cd4fc4f5b7ce63da8711148ae8ceb2d24a1be4a1e58a57fe5659406"
+    },
+    {
+      "name": "Applio/tabs/cover/__init__.py",
+      "sha256": "539020c149011fc322cdff924baae77f0222de867efcd0caf90e4ac0f314883e"
+    },
+    {
+      "name": "tools/voice_cards.py",
+      "sha256": "2d4cc357ee599025859762e2668761fdd995d06c869bd8238ca7bed4d93ce514"
+    },
+    {
+      "name": "tools/voice_identity.py",
+      "sha256": "6e1340414af9586116921167309c0a373a6b841144ad1bb46ee4b7ee6a9f98ec"
+    },
+    {
+      "name": "tools/voice_catalog.py",
+      "sha256": "914b077c0c2259d609d0cd9318afc872723bd47eccfe04a6e05e8f8b75d45c23"
+    },
+    {
+      "name": "tools/workbench_health.py",
+      "sha256": "ad6e13be8ee30a62985a1cb4ccbc9a3fbabc59e1428c2630f3932cbc7ff0eeed"
+    },
+    {
+      "name": "tools/cover_workflow.py",
+      "sha256": "e85b9150ec4a5b7a39fa3073fac22a9507aa1f05374ac30f1f36ba03e8842b9c"
+    },
+    {
+      "name": "tools/cover_analysis.py",
+      "sha256": "72146daa8cf9083b3b19bfbad417fa94131dfb8a4f31445064a86e70c2d4e859"
+    },
+    {
+      "name": "tools/lead_focus.py",
+      "sha256": "ef227be00483b6bd4c9f129d1a9ec3b98f7fa9650256837a44f6a15c684fa9d8"
+    },
+    {
+      "name": "tools/mix_audio.py",
+      "sha256": "653ffe547b5b7cbf907ad5d3abe4252fbd11e591de5c16e781993dc3504b40bf"
+    },
+    {
+      "name": "tools/workflow_runtime.py",
+      "sha256": "4dd7b1ae80ded0cea256038110ffbdcec924594ce42683d7085694aa6855a44e"
+    },
+    {
+      "name": "start_applio.py",
+      "sha256": "2f97b9f828be7991320fb476d30d650d5a88e640ef30f8e4755fafd02086261d"
+    },
+    {
+      "name": "Start-Applio.cmd",
+      "sha256": "9443f68ed4c6e4474f06f4c7edc9c24b25975e0bc734d0c4f89bd0ea2e37e59a"
+    }
+  ],
+  "wheels": [
+    {
+      "name": "audio_separator-0.48.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/83/50/29d83017f8efc049a9db683b20467083e3130256a98ea24237eb3eb6d016/audio_separator-0.48.0-py3-none-any.whl",
+      "sha256": "c97b3bedcd54b401c22df7d518284a9ed143f66071496347e9f8da9d32ca7aec"
+    },
+    {
+      "name": "samplerate-0.1.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0c/3c/4c1aa376332d18e708dcc3289e4dbdd2c508bcac1b8eb1b35b73092fa00f/samplerate-0.1.0-py2.py3-none-any.whl",
+      "sha256": "f55e5c9d0a8ba3c82a53b7d9c34a2d145439c61166a7f310efaec88f2781b8f8"
+    },
+    {
+      "name": "beartype-0.18.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/64/43/7a1259741bd989723272ac7d381a43be932422abcff09a1d9f7ba212cb74/beartype-0.18.5-py3-none-any.whl",
+      "sha256": "5301a14f2a9a5540fe47ec6d34d758e9cd8331d36c4760fc7a5499ab86310089"
+    },
+    {
+      "name": "rotary_embedding_torch-0.6.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/10/1a/d78ef65d18ed5b9b8d04e68c69ef393adecc36f189186e250089ed432d7d/rotary_embedding_torch-0.6.5-py3-none-any.whl",
+      "sha256": "96c0b27b688820cbde652dd7869cf035b4f653eee53ddaf78133cf7cdd4aab19"
+    },
+    {
+      "name": "diffq_fixed-0.2.4-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/33/14/94327d99f551136ac95bdc9697a1738f78ab3bb63afe8ce58b2b9854cd3a/diffq_fixed-0.2.4-cp312-cp312-win_amd64.whl",
+      "sha256": "81087279979db570723ca0911265635d7c3132cc8b74bc52bdea94881440ce96"
+    },
+    {
+      "name": "julius-0.2.8-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/86/43/efdb0bcb07c47826fa55857cec0deb743f74cd83b6ba5ec9e413505a72e6/julius-0.2.8-py3-none-any.whl",
+      "sha256": "6891235cbc355e629d839f87489bff8ca46e57a0e7cc35abb909c7a2aa538c25"
+    },
+    {
+      "name": "onnx2torch_py313-1.6.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f3/14/bb49cfba5020c99ec37efcf64bb79f9793c1068992feffa81bcad9e10c92/onnx2torch_py313-1.6.0-py3-none-any.whl",
+      "sha256": "03b1cc771f93941cc221635547e97dd7823dffc05f052057e51c6a45fbacba70"
+    },
+    {
+      "name": "six-1.17.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl",
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+    },
+    {
+      "name": "torchvision-0.26.0-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/1c/a9/c272623a0f735c35f0f6cd6dc74784d4f970e800cf063bb76687895a2ab9/torchvision-0.26.0-cp312-cp312-win_amd64.whl",
+      "sha256": "7993c01648e7c61d191b018e84d38fe0825c8fcb2720cd0f37caf7ba14404aa1"
+    },
+    {
+      "name": "cython-3.3.1-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/4c/6b/de4b5b3f43bccd82ef48071a33c48315098867eafe6ae3a39f1064f8d331/cython-3.3.1-cp312-cp312-win_amd64.whl",
+      "sha256": "fd81cfc6e94c43c5c0fe50439c11b90dc89cc6b323f92b37edc6a951d0a619d7"
+    },
+    {
+      "name": "ml_collections-1.1.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ab/8a/18d4ff2c7bd83f30d6924bd4ad97abf418488c3f908dea228d6f0961ad68/ml_collections-1.1.0-py3-none-any.whl",
+      "sha256": "23b6fa4772aac1ae745a96044b925a5746145a70734f087eaca6626e92c05cbc"
+    },
+    {
+      "name": "onnx_weekly-1.24.0.dev20261123-cp312-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/c8/c1/1b79e1938944916704e4e20625b4074c19fbc8ba798757896abf5d83d004/onnx_weekly-1.24.0.dev20261123-cp312-abi3-win_amd64.whl",
+      "sha256": "1c674faa920c570d1d28ea2b8587ea3a892c24b08622d13ebccdbe3716a4f853"
+    }
+  ],
+  "separation": [
+    {
+      "name": "UVR-MDX-NET-Inst_HQ_3.onnx",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/UVR-MDX-NET-Inst_HQ_3.onnx",
+      "sha256": "317554b07fe1ea5279a77f2b1520a41ea4b93432560c4ffd08792c30fddf9adc",
+      "optional": false
+    },
+    {
+      "name": "UVR_MDXNET_KARA_2.onnx",
+      "url": "https://huggingface.co/notabilia/uvr5-models/resolve/main/UVR_MDXNET_KARA_2.onnx",
+      "sha256": "bf32e15105a09c0f7dddd2b67346146334d6f3ecb399ed7638eba2ab07cbf5f4",
+      "optional": true
+    },
+    {
+      "name": "download_checks.json",
+      "url": "https://raw.githubusercontent.com/TRvlvr/application_data/main/filelists/download_checks.json",
+      "sha256": "4cea98897eb6784e7dbd5b03eb397f508a72b92ed4b3ec773fdea8b1587d7d29",
+      "optional": false
+    },
+    {
+      "name": "mdx_model_data.json",
+      "url": "https://raw.githubusercontent.com/TRvlvr/application_data/main/mdx_model_data/model_data_new.json",
+      "sha256": "1aca8f9bcc57233bc714029663a9ec2345d9c7721f91e5e08f46392a879c6a9a",
+      "optional": false
+    },
+    {
+      "name": "vr_model_data.json",
+      "url": "https://raw.githubusercontent.com/TRvlvr/application_data/main/vr_model_data/model_data_new.json",
+      "sha256": "6a2021b9aa355c10f845b68c73944d47bd9e1fdf37b8a584b14ce8f88b09bb2f",
+      "optional": false
+    }
+  ],
+  "archive": {
+    "name": "ApplioV3.7.2.zip",
+    "sha256": "a177815f88631b28989836d6a88a6f71a3cb3f7eb6c45eefce757d8ac502c979",
+    "url": "https://huggingface.co/IAHispano/Applio/resolve/4d83961296ca8f23007b7df994de7d7086b0d36e/Compiled/Windows/ApplioV3.7.2.zip"
+  }
+}
